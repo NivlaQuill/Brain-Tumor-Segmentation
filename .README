@@ -1,1 +1,16 @@
-Brain
+Multiple method of tumor segmentaation and pipelines
+
+Elaboration:
+Regularly, the method of tumor segmentation applies deep learning method. Such as YOLO, CNN, and etc. 
+However, the current method applies different methods, such as:
+  - start --> 
+      Applies the determined preprocessing -->
+      Applied K-Means to the resulting image--> 
+      Use Otsu for segmentation --> 
+      End
+  - Start --> 
+      Applies the determined preprocessing  --> 
+      Applies K-Means to the Resulting Image --> 
+      Applies Yolo for Segmentation --> 
+      End
+
