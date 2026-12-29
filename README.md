@@ -1,4 +1,4 @@
-Multiple method of tumor segmentaation and pipelines
+<h1> Multiple method of tumor segmentaation and pipelines </h1>
 
 Elaboration:
 Regularly, the method of tumor segmentation applies deep learning method. Such as YOLO, CNN, and etc. 
@@ -41,6 +41,18 @@ On the other hand, the last three images are brain scan of patient with brain tu
 <img width="225" height="225" alt="Y36" src="https://github.com/user-attachments/assets/d38f2171-cc5c-4e3d-9f22-5677a2d3c06e" />
 <img width="225" height="225" alt="Y45" src="https://github.com/user-attachments/assets/182b7511-b03a-4226-ac41-81188e3de49d" />
 <img width="225" height="225" alt="Y37" src="https://github.com/user-attachments/assets/8b6ce446-4267-45f4-b367-7ed3aa21f8d5" />
+
+<h2> Code Explanation -- Baseline </h2>
+The current code snipped shows the main function to start the code. 
+<img width="998" height="387" alt="image" src="https://github.com/user-attachments/assets/f5f6e7fb-e90d-4346-8bee-52542ff5395a" />
+The function contains five parameters, such as:
+
+*  InputFolder: the directory of the function
+*  OutputFolder: the output directory for the segmented test file
+*  iterVal: the amount of iteration required for the k-means
+*  included_custom_preprocessing: (set by default to false) set true to use OSU and CLAHE.
+
+
 
 Before the application of machine learning, the determined target area must be selected. To get the regional target area, the proposed method is used alongside the available feature of Roboflow. However, the proposed method is flowed on the count that the method does not involve profesionals. 
 Roboflow (https://roboflow.com/)
