@@ -52,6 +52,28 @@ The function contains five parameters, such as:
 *  iterVal: the amount of iteration required for the k-means
 *  included_custom_preprocessing: (set by default to false) set true to use OSU and CLAHE.
 
+First, in Segment Image, we split the image into grey image, and only the red layer shall be selected. Thereafter, the process image is fitted with the and then clustered. 
+After that, otsu was applied to devide the result into two separate, either black or white. 
+<img width="937" height="615" alt="image" src="https://github.com/user-attachments/assets/f3c8494b-9952-4dbb-8583-a8fb5dd1070a" />
+
+The result of this algorithm can be seen in this: The first two are MRI scans of two brains with tumor, whilst the last one is a health brain. The split were imprecise, and other brain matter were also labled as tumors
+
+
+<img width="300" height="380" alt="Y15_jpg rf dDdxdaRkqoYhQN6co1KD" src="https://github.com/user-attachments/assets/a3a8b00b-38d4-4ac8-96d0-1668ab126122" />
+<img width="300" height="300" alt="Y14_jpg rf YzIPAul4eWutTMcxpVLF" src="https://github.com/user-attachments/assets/2620680a-47c8-4da9-8009-db0068eafad5" />
+<img width="300" height="300" alt="20 no_jpg rf nUUnD2RnMIRC6p3FeoNM" src="https://github.com/user-attachments/assets/872c464d-204c-43a8-983b-711d5cbe7c17" />
+
+The hyperparameters was increase (k means and iteration) to 10 and 100. 
+
+<img width="272" height="331" alt="Y243_JPG rf kbQOQsBSXj3UPn6iUPIe_k_10_iter_100_cus-pros_False" src="https://github.com/user-attachments/assets/85f387f6-aac5-4a5e-9224-65cc56acf5dd" />
+<img width="272" height="331" alt="Y243_JPG rf kbQOQsBSXj3UPn6iUPIe" src="https://github.com/user-attachments/assets/bc6b06d0-2b71-4926-b310-4da97648f145" />
+</br>
+<img width="200" height="253" alt="Y106_jpg rf UrIM0PBR9l1HYptQ3Fsu_k_10_iter_100_cus-pros_False" src="https://github.com/user-attachments/assets/f0f4267c-ebd5-4729-82fc-4ee7e9bb140e" />
+<img width="200" height="253" alt="Y106_jpg rf UrIM0PBR9l1HYptQ3Fsu" src="https://github.com/user-attachments/assets/343a7dfb-2ed9-48de-8e47-9b0cf299020a" />
+</br>
+<img width="228" height="221" alt="36 no_jpg rf iUQVhB75kT2HQWI4rxFr_k_10_iter_100_cus-pros_False" src="https://github.com/user-attachments/assets/98961649-0718-4517-a9ed-6d4ba3a2723d" />
+<img width="228" height="221" alt="36 no_jpg rf iUQVhB75kT2HQWI4rxFr" src="https://github.com/user-attachments/assets/7cab746a-135a-4cbc-b1c9-6aabf5d01bd9" />
+
 
 
 Before the application of machine learning, the determined target area must be selected. To get the regional target area, the proposed method is used alongside the available feature of Roboflow. However, the proposed method is flowed on the count that the method does not involve profesionals. 
